@@ -1,9 +1,9 @@
 # 💫 About Me:
-🔭 Currently working on improving [cs2cyberfun.ru](https://cs2cyberfun.ru).<br>  
+🔭 Currently working on improving Null.<br>  
 🌐 Building my **personal portfolio website**.<br>  
 📘 Learning **C++**.<br>  
-🤝 Technical Administrator & Developer of the **cs2cyberfun.ru** project.<br>  
-🌱 Currently studying at **MGKEIT (Moscow State College of Electromechanics and Information Technologies)**.  
+🤝 Technical Administrator & Developer of the **Null** project.<br>  
+🌱 Currently studying at **IT.Moscow**.  
 
 ---
 
