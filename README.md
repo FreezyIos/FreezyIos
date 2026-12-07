@@ -52,20 +52,17 @@
 
 ### 📊 GitHub Stats
 
-<!-- GitHub Readme Stats: основная карточка. theme можно менять (dark, radical, onedark и т.д.) -->
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=FreezyIos&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreezyIos&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <img height="160em" src="https://github-stats-extended.vercel.app/api?username=FreezyIos&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img height="160em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FreezyIos&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
 </p>
 
-<!-- Streak Stats: серия ежедневных коммитов. Замени FreezyIos -->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=FreezyIos&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<!-- Trophy: трофеи за активность. Параметр column=-1 делает ширину адаптивной -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=FreezyIos&theme=onedark&column=-1&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+  <img src="https://github-profile-repo.vercel.app/?username=FreezyIos&theme=onedark&column=-1&no-frame=true&no-bg=true" alt="GitHub Trophies" />
 </p>
 
 ---
