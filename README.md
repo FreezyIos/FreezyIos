@@ -10,6 +10,12 @@
 
 ---
 
+<p align="center">
+  <a href="https://freezyforce.ru/"><img src="./assets/freezy-force-mark.svg" width="40" height="40" alt="Freezy Force website"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/FreezyIos/mica-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FreezyIos/mica-browser/main/assets/logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FreezyIos/mica-browser/main/assets/logo-light.png"><img src="https://raw.githubusercontent.com/FreezyIos/mica-browser/main/assets/logo-dark.png" width="40" height="40" alt="Mica browser on GitHub"></picture></a>
+</p>
+
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
